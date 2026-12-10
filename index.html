@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radio Fuori Ufficio FM</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  background: linear-gradient(135deg,#ff4f91,#8c52ff,#20c9c3);
+  padding: 25px 15px;
+}
+
+.radio {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 30px 20px;
+  background: #25213d;
+  border: 5px solid #ffd34e;
+  border-radius: 30px;
+  box-shadow: 0 12px 35px #25133b80;
+}
+
+h1 {
+  color: #ffd34e;
+  font-size: clamp(28px,6vw,43px);
+  margin-bottom: 8px;
+}
+
+h2 {
+  color: #ff719b;
+  font-size: clamp(19px,4vw,27px);
+}
+
+.onair {
+  display: inline-block;
+  background: #ed315b;
+  padding: 9px 22px;
+  border-radius: 30px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin: 15px;
+}
+
+.emoji {
+  font-size: 65px;
+  margin: 10px;
+}
+
+.player {
+  margin: 25px auto;
+  overflow: hidden;
+  border-radius: 15px;
+  width: 100%;
+}
+
+iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.message {
+  color: #ffd34e;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 25px 0;
+}
+
+footer {
+  color: #ddd4ee;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+<div class="radio">
+
+  <div class="onair">● ON AIR</div>
+
+  <h1>RADIO FUORI UFFICIO FM</h1>
+
+  <h2>PLAYLIST SUPERMEGAIGNORANTE</h2>
+
+  <div class="emoji">📻 🎶 🕺</div>
+
+  <p>La radio ufficiale della pausa!</p>
+
+  <div class="player">
+    <iframe
+      src="https://www.youtube.com/embed/videoseries?list=PLWXmjOBNj0hw"
+      title="Playlist Radio Fuori Ufficio FM"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="message">
+    VIETATO LAVORARE SENZA MUSICA! 😂
+  </div>
+
+  <p>Premi PLAY e dimentica l'ufficio.</p>
+
+  <footer>
+    RADIO FUORI UFFICIO FM · TRASMETTIAMO ALLEGRIA!
+  </footer>
+
+</div>
+</body>
+</html>
